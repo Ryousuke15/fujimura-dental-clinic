@@ -139,7 +139,7 @@ section{padding:88px 32px}
    ========================================================= */
 .mv{position:relative;min-height:calc(100vh - var(--header-h));min-height:calc(100svh - var(--header-h));display:flex;align-items:center;overflow:hidden;background:linear-gradient(135deg,#efe8f8 0%,#f7f4fc 55%,#e9e0f5 100%)}
 .mv-photo{position:absolute;inset:0;border-radius:0}
-.mv-photo img{opacity:.9}
+.mv-photo img{opacity:.9;object-position:right top}
 .mv-photo::after{content:'';position:absolute;inset:0;z-index:2;background:linear-gradient(90deg,rgba(253,252,255,.94) 0%,rgba(253,252,255,.8) 45%,rgba(253,252,255,.1) 100%)}
 .mv-photo::before{display:none}
 .mv-inner{position:relative;z-index:3;width:100%;max-width:1140px;margin:0 auto;padding:48px 32px}
